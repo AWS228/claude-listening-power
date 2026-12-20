@@ -10,3 +10,5 @@ storage/
 *.webm
 *.mp3
 *.wav
+output/
+*_claude_analysis/
