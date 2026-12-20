@@ -1,0 +1,3 @@
+# Optional local video/audio analysis dependencies.
+# FFmpeg and ffprobe must also be installed separately and available on PATH.
+faster-whisper>=1.1,<2.0
